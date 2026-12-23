@@ -1,7 +1,7 @@
 {
-  "code": 4,
-  "name": "1.3",
-  "notes": "Gestos más fiables, sobre todo recientes, y un registro para ver qué falla.",
+  "code": 5,
+  "name": "1.4",
+  "notes": "Recientes reacciona antes.",
   "file": "FaroGestos.apk",
-  "sha256": "06b4694df5704e817fe3206453e56caede18f7c8a92e22ecc6d3fcb444094904"
+  "sha256": "1319c70757dd5e947a810745b4d29cedaa9616f6ba05c77214ab942bc17183df"
 }
