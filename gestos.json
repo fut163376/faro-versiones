@@ -1,7 +1,7 @@
 {
-  "code": 5,
-  "name": "1.4",
-  "notes": "Recientes reacciona antes.",
+  "code": 6,
+  "name": "1.5",
+  "notes": "Ya no sale en recientes, para que los gestos no se apaguen al limpiar la lista. Y se encienden con un toque.",
   "file": "FaroGestos.apk",
-  "sha256": "1319c70757dd5e947a810745b4d29cedaa9616f6ba05c77214ab942bc17183df"
+  "sha256": "8fb90692a067ea44d8aa95e7b3f30dde0efd365d4b39fec4518669c93d88f10e"
 }
