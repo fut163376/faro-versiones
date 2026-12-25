@@ -1,7 +1,7 @@
 {
-  "code": 15,
-  "name": "1.9",
-  "notes": "Faro ahora también busca y actualiza Faro Gestos.",
+  "code": 16,
+  "name": "1.9.1",
+  "notes": "Volver al inicio es más ligero: ya no se rehace la pantalla cada vez.",
   "file": "Faro.apk",
-  "sha256": "a62c636d379d04b8721d8321e178f486af08a47013fb537b9046f1a25c477b8f"
+  "sha256": "77b3598f49e553a80d99522b9bbdd6dfa734e8b6335ccdb2812427431691594a"
 }

@@ -1,7 +1,7 @@
 {
-  "code": 6,
-  "name": "1.5",
-  "notes": "Ya no sale en recientes, para que los gestos no se apaguen al limpiar la lista. Y se encienden con un toque.",
+  "code": 7,
+  "name": "1.6",
+  "notes": "Gestos más fluidos: el dibujo sigue mejor al dedo y hay menos trabajo en cada gesto.",
   "file": "FaroGestos.apk",
-  "sha256": "8fb90692a067ea44d8aa95e7b3f30dde0efd365d4b39fec4518669c93d88f10e"
+  "sha256": "9250b9f432159c263c0d3b82357937eba6c2e0d229781a1ab68700ceec54445b"
 }
