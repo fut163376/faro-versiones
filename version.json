@@ -1,7 +1,7 @@
 {
-  "code": 17,
-  "name": "1.9.2",
-  "notes": "Si Faro falla al arrancar, entra en un inicio sencillo y guarda un informe. Y el gesto de atrás vuelve a funcionar en Faro con los botones ocultos.",
+  "code": 18,
+  "name": "2.0",
+  "notes": "Copia de seguridad automática, y modos que son el mismo en los dos dispositivos. Actualiza los dos.",
   "file": "Faro.apk",
-  "sha256": "169d57532660309460adf645b279603fedcfb320f637c66b1548b3d58bf6cc9f"
+  "sha256": "124003b8420a20a6c5eac5edcbc0dc404bc500b0fe25a758e0949dfe6a03356c"
 }
