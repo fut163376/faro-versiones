@@ -1,7 +1,7 @@
 {
-  "code": 18,
-  "name": "2.0",
-  "notes": "Copia de seguridad automática, y modos que son el mismo en los dos dispositivos. Actualiza los dos.",
+  "code": 19,
+  "name": "2.1",
+  "notes": "Los modos compartidos sincronizan también lo que apuntas dentro de los widgets, y los widgets de otras apps. Actualiza los dos.",
   "file": "Faro.apk",
-  "sha256": "124003b8420a20a6c5eac5edcbc0dc404bc500b0fe25a758e0949dfe6a03356c"
+  "sha256": "bd9495d1be348621af1f893cf1ac2b43b2abfc95763a979a685b8cdb8088633c"
 }
