@@ -1,7 +1,7 @@
 {
-  "code": 7,
-  "name": "1.6",
-  "notes": "Gestos más fluidos: el dibujo sigue mejor al dedo y hay menos trabajo en cada gesto.",
+  "code": 8,
+  "name": "1.7",
+  "notes": "Recientes ya no se pide dos veces y salta antes. Los bordes molestan menos: zona más estrecha, y libre en el inicio de Faro.",
   "file": "FaroGestos.apk",
-  "sha256": "9250b9f432159c263c0d3b82357937eba6c2e0d229781a1ab68700ceec54445b"
+  "sha256": "39e8e291b564b1c8b465c2f2bd538ede6b2a7c7f090eb588a79fe6ef5720dfdc"
 }

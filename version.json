@@ -1,7 +1,7 @@
 {
-  "code": 16,
-  "name": "1.9.1",
-  "notes": "Volver al inicio es más ligero: ya no se rehace la pantalla cada vez.",
+  "code": 17,
+  "name": "1.9.2",
+  "notes": "Si Faro falla al arrancar, entra en un inicio sencillo y guarda un informe. Y el gesto de atrás vuelve a funcionar en Faro con los botones ocultos.",
   "file": "Faro.apk",
-  "sha256": "77b3598f49e553a80d99522b9bbdd6dfa734e8b6335ccdb2812427431691594a"
+  "sha256": "169d57532660309460adf645b279603fedcfb320f637c66b1548b3d58bf6cc9f"
 }
