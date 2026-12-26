@@ -1,7 +1,7 @@
 {
-  "code": 19,
-  "name": "2.1",
-  "notes": "Los modos compartidos sincronizan también lo que apuntas dentro de los widgets, y los widgets de otras apps. Actualiza los dos.",
+  "code": 20,
+  "name": "2.2",
+  "notes": "Mando: maneja desde un dispositivo la música y los vídeos que suenan en el otro. Actualiza los dos.",
   "file": "Faro.apk",
-  "sha256": "bd9495d1be348621af1f893cf1ac2b43b2abfc95763a979a685b8cdb8088633c"
+  "sha256": "863dea3c0402693e17f47048605a958a38594615780f67108399fe1a7a377e26"
 }
