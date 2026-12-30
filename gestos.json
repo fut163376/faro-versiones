@@ -1,7 +1,7 @@
 {
-  "code": 10,
-  "name": "1.9",
-  "notes": "Prueba guiada: repites cada gesto unas veces y la app se ajusta a tu mano.",
+  "code": 11,
+  "name": "2.0",
+  "notes": "Los bordes ya no se quedan encogidos después de escribir, y el ajuste sale de tus propios gestos.",
   "file": "FaroGestos.apk",
-  "sha256": "09ea35110c9c0a6078aeb7f3a61c979f562b3a8f8791cd0ca85c3a2ce3b83416"
+  "sha256": "f44ff8b6e59c9e49d3b5a0a89caca3ae77f68a1b8ce11eecfe914226ed79c4eb"
 }
