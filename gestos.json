@@ -1,7 +1,7 @@
 {
-  "code": 9,
-  "name": "1.8",
-  "notes": "Los bordes se apartan mientras escribes, para que no se coman teclas.",
+  "code": 10,
+  "name": "1.9",
+  "notes": "Prueba guiada: repites cada gesto unas veces y la app se ajusta a tu mano.",
   "file": "FaroGestos.apk",
-  "sha256": "7e49f9ac9a201a25133312f470e93f6e677c3f7633e8af22ed3b168f0c8a5f06"
+  "sha256": "09ea35110c9c0a6078aeb7f3a61c979f562b3a8f8791cd0ca85c3a2ce3b83416"
 }
